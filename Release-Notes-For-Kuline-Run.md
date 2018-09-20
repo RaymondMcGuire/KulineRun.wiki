@@ -2,6 +2,7 @@
  [KuLineRun](https://raymondmcguire.github.io/project/RWProject/v0.15/)
 
 ## TODO List
+TODO:
 -Items Config (Include Background Assets, Floating Ground, Enemy, Food Items, etc)
 -Fix IPad and IPhone's Audio Bug
 -Special Mode Effects
