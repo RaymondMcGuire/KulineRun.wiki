@@ -1,5 +1,3 @@
-# Release Notes For Kuline Run
-
 ## Demo Link
  [KuLineRun](https://raymondmcguire.github.io/project/RWProject/v0.15/)
 
