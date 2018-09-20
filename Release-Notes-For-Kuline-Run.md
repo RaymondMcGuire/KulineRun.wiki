@@ -3,11 +3,11 @@
 
 ## TODO List
 TODO:
--Items Config (Include Background Assets, Floating Ground, Enemy, Food Items, etc)
--Fix IPad and IPhone's Audio Bug
--Special Mode Effects
--Explosion Effect when User Attacked Cat
--etc
+- Items Config (Include Background Assets, Floating Ground, Enemy, Food Items, etc)
+- Fix IPad and IPhone's Audio Bug
+- Special Mode Effects
+- Explosion Effect when User Attacked Cat
+- etc
 
 ## v0.15 - September 20th, 2018
 New features:
