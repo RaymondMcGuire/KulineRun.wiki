@@ -14,7 +14,6 @@ New features:
 - add some background assets
 - add player's control panel for IPad and IPhone(desktop device will not display)
 
-Various dependency updates
 ## v0.136~v0.14 - September 19th, 2018
 New features:
 - Adaptive UI (PC,IPad,IPhone)
