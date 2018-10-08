@@ -1,5 +1,5 @@
 ## Demo Link
- [KuLineRun](https://raymondmcguire.github.io/project/RWProject/v0.15/)
+ [KuLineRun](https://raymondmcguire.github.io/project/KulineRun/)
 
 ## TODO List
 TODO:
@@ -8,6 +8,15 @@ TODO:
 - Special Mode Effects
 - Explosion Effect when User Attacked Cat
 - etc
+
+## v0.2 - October 09th, 2018
+New features:
+- add effects for different food 
+Bugfixes:
+- wrong display when player jumped to the platform
+- player initial speed
+- player just can jump twice
+- cat's position
 
 ## v0.15 - September 20th, 2018
 New features:
